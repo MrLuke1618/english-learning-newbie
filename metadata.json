@@ -1,0 +1,6 @@
+{
+  "name": "Cô Giáo Nhỏ - Học Tiếng Anh Cho Bác Sĩ Đông Y",
+  "description": "Gia sư tiếng Anh nhẹ nhàng, kiên nhẫn và ấm áp dành riêng cho bác sĩ Đông y bắt đầu từ con số 0.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
