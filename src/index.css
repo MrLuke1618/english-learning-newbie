@@ -6,10 +6,13 @@
     --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
   }
 
-  body {
+  html, body, #root {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
     font-family: var(--font-sans);
-    background-color: #FAF8F5;
-    color: #292524;
+    background-color: #05070B;
+    color: #F8FAFC;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
@@ -20,18 +23,11 @@
   }
 }
 
-/* Custom scrollbar matching the 5-color herbal theme */
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+/* Hide scrollbars for internal live chat logs only */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
-::-webkit-scrollbar-track {
-  background: #FAF8F5;
-}
-::-webkit-scrollbar-thumb {
-  background: #D6D3D1;
-  border-radius: 9999px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #A8A29E;
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
